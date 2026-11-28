@@ -46,8 +46,8 @@ Simulação em C dos modos de mapeamento de memória cache: direto, associativo 
 
 ## 📚 Atualmente estudando
 
-- 📖 PROBABILIDADE E ESTATÍSTICA
-- 📖 LINGUAGEM DE PROGRAMAÇÃO II (Java & SQL)
+- 📖 PROBABILIDADE E ESTATÍSTICA : 6.2
+- 📖 LINGUAGEM DE PROGRAMAÇÃO II (Java & SQL) : 7.2
 - 📖 SISTEMAS OPERACIONAIS
 - 📖 BANCO DE DADOS I
 - 📖 LABORATÓRIO DE PROGRAMAÇÃO II
