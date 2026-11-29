@@ -9,7 +9,7 @@
 ## 🛠️ Tecnologias & Ferramentas
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,nodejs,mysql,postgres,html,css,git,github,linux&perline=12" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,nodejs,mysql,html,css,git,github,linux&perline=12" alt="Tecnologias" />
 </p>
 
 ---
