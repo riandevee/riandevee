@@ -1,7 +1,7 @@
 # Olá, eu sou o Rian! 👋
 
 🎓 Cursando **Sistemas de Informação** na UFGD  
-📍 Itaporã/Dourados, MS — Brasil  
+📍 Dourados, MS — Brasil  
 🚀 Buscando minha primeira oportunidade como desenvolvedor (estágio/júnior)
 
 ---
