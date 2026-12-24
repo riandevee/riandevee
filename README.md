@@ -2,7 +2,7 @@
 
 🎓 Cursando **Sistemas de Informação** na UFGD  
 📍 Dourados, MS — Brasil  
-🚀Desenvolvedor web em meio período, buscando estágio ou vaga júnior em desenvolvimento, dados ou IA
+🚀 Desenvolvedor web em meio período, buscando estágio ou vaga júnior em desenvolvimento, dados ou IA
 
 ---
 
