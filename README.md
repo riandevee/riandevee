@@ -2,7 +2,7 @@
 
 🎓 Cursando **Sistemas de Informação** na UFGD  
 📍 Dourados, MS — Brasil  
-🚀 Buscando minha primeira oportunidade como desenvolvedor (estágio/júnior)
+🚀Desenvolvedor web em meio período, buscando estágio ou vaga júnior em desenvolvimento, dados ou IA
 
 ---
 
@@ -40,12 +40,12 @@ Monitoramento de integridade de arquivos com Node.js, Express e hash Bcrypt.
 
 ## 📚 Atualmente estudando
 
-- Banco de Dados I
-- Linguagem de Programação II (Java & SQL)
-- Sistemas Operacionais
-- Probabilidade e Estatística
-- Laboratório de Programação II
+- **Python:** type hints, dataclasses, tratamento de erros, arquivos e JSON
+- **Git e GitHub:** branches, pull requests e resolução de conflitos
 
+## 🏅 Certificados
+
+- [Claude Code in Action](https://academy.claude.com/verify/bba2683469da292e5878e56e2fafd6e9) — Claude Academy (Anthropic), dez/2026
 ---
 
 ## 📫 Contato
